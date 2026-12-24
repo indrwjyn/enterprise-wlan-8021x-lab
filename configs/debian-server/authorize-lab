@@ -1,0 +1,11 @@
+# Put at the TOP of /etc/freeradius/3.0/mods-config/files/authorize
+staf-niko Cleartext-Password := "<PASSWORD_STAF>"
+    Reply-Message = "Selamat Datang di Jaringan Synergy Corp",
+    Tunnel-Type = VLAN,
+    Tunnel-Medium-Type = IEEE-802,
+    Tunnel-Private-Group-Id = "10"
+
+magang-uji Cleartext-Password := "<PASSWORD_MAGANG>"
+    Tunnel-Type = VLAN,
+    Tunnel-Medium-Type = IEEE-802,
+    Tunnel-Private-Group-Id = "30"

@@ -1,0 +1,10 @@
+*.vdi
+*.vmdk
+*.ova
+*.iso
+*.npk
+*.backup
+*.log
+*.docx
+*.pdf
+.env

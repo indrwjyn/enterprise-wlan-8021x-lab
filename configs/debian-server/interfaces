@@ -1,0 +1,17 @@
+source /etc/network/interfaces.d/*
+
+auto lo
+iface lo inet loopback
+
+allow-hotplug enp0s3
+iface enp0s3 inet dhcp
+
+auto enp0s8
+iface enp0s8 inet manual
+
+auto enp0s8.20
+iface enp0s8.20 inet static
+    address 192.168.20.10/24
+    vlan-raw-device enp0s8
+    up ip route replace 192.168.10.0/24 via 192.168.20.1
+    up ip route replace 192.168.30.0/24 via 192.168.20.1

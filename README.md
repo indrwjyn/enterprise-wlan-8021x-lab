@@ -1,6 +1,6 @@
 # Lab Jaringan Enterprise: VLAN, CAPsMAN, 802.1X/RADIUS, dan Captive Portal
 
-[English](README.en.md)
+🇮🇩 Bahasa Indonesia | [🇬🇧 English](README.en.md)
 
 Lab virtual untuk tugas Administrasi Jaringan Komputer. Ini bukan konfigurasi produksi.
 

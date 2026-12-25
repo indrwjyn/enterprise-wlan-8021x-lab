@@ -1,6 +1,6 @@
 # Enterprise Network Lab: VLAN, CAPsMAN, 802.1X/RADIUS and Captive Portal
 
-[Bahasa Indonesia](README.md)
+[🇮🇩 Bahasa Indonesia](README.md) | 🇬🇧 English
 
 A virtual lab built for a Computer Network Administration course. This is not a production configuration.
 
